@@ -1,0 +1,12 @@
+/*
+Langkah Menentukan Angka Ganjil/Genap
+1. Menyimpan atau mengatur nilai nomer dan disimpan di variabel a;
+2. Variable Menyimpan data terbaru
+3. percabangan menerima input berupa nomer dari variable a;
+4. kode diolah dengan cara nomer dari input tadi dibagiSisaHasil/modulus dua;
+5. jika variable a modulus 2 = 0;
+6. maka dia akan masuk kondisi pertama dan memberi console.log("Genap");
+7. jika variable a modulus 2 =! 0;
+8. maka dia akan masuk kondisi kedua dan memberi console.log("Ganjil");
+
+*/
